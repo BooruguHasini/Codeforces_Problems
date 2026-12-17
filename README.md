@@ -6,19 +6,27 @@
 
 | Total Problems | Topics |
 |---|---|
-| 8 | 5 |
+| 9 | 7 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
+- [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (1)
 - [games](#games) (1)
+- [greedy](#greedy) (1)
 - [implementation](#implementation) (4)
-- [math](#math) (2)
+- [math](#math) (3)
 - [strings](#strings) (1)
 
 ---
+
+### bitmasks
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1421A | [XORwice](https://codeforces.com/contest/1421/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1421/A%20-%20XORwice/solution.cpp) |
 
 ### brute force
 
@@ -31,6 +39,12 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2263A | [Min Max Game](https://codeforces.com/contest/2263/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/2263/A%20-%20Min%20Max%20Game/solution.cpp) |
+
+### greedy
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 1421A | [XORwice](https://codeforces.com/contest/1421/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1421/A%20-%20XORwice/solution.cpp) |
 
 ### implementation
 
@@ -47,6 +61,7 @@
 |---|---------|------------|----------|
 | 617A | [Elephant](https://codeforces.com/contest/617/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/617/A%20-%20Elephant/solution.cpp) |
 | 1335A | [Candies and Two Sisters](https://codeforces.com/contest/1335/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1335/A%20-%20Candies%20and%20Two%20Sisters/solution.cpp) |
+| 1421A | [XORwice](https://codeforces.com/contest/1421/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1421/A%20-%20XORwice/solution.cpp) |
 
 ### strings
 
