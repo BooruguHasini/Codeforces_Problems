@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 93 | 16 |
+| 95 | 16 |
 
 ---
 
@@ -15,14 +15,14 @@
 - [binary search](#binary-search) (1)
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (17)
-- [constructive algorithms](#constructive-algorithms) (4)
+- [constructive algorithms](#constructive-algorithms) (5)
 - [data structures](#data-structures) (1)
 - [dp](#dp) (1)
 - [games](#games) (3)
 - [graph matchings](#graph-matchings) (1)
-- [greedy](#greedy) (17)
+- [greedy](#greedy) (18)
 - [implementation](#implementation) (63)
-- [math](#math) (32)
+- [math](#math) (34)
 - [number theory](#number-theory) (1)
 - [shortest paths](#shortest-paths) (1)
 - [sortings](#sortings) (9)
@@ -73,6 +73,7 @@
 | 266B | [Queue at the School](https://codeforces.com/contest/266/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/266/B%20-%20Queue%20at%20the%20School/solution.cpp) |
 | 443A | [Anton and Letters](https://codeforces.com/contest/443/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/443/A%20-%20Anton%20and%20Letters/solution.cpp) |
 | 1343B | [Balanced Array](https://codeforces.com/contest/1343/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1343/B%20-%20Balanced%20Array/solution.cpp) |
+| 1951A | [Dual Trigger](https://codeforces.com/contest/1951/problem/A) | 900 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1951/A%20-%20Dual%20Trigger/solution.cpp) |
 
 ### data structures
 
@@ -117,6 +118,7 @@
 | 1857A | [Array Coloring](https://codeforces.com/contest/1857/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1857/A%20-%20Array%20Coloring/solution.cpp) |
 | 1858A | [Buttons](https://codeforces.com/contest/1858/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1858/A%20-%20Buttons/solution.cpp) |
 | 1873B | [Good Kid](https://codeforces.com/contest/1873/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1873/B%20-%20Good%20Kid/solution.cpp) |
+| 1951A | [Dual Trigger](https://codeforces.com/contest/1951/problem/A) | 900 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1951/A%20-%20Dual%20Trigger/solution.cpp) |
 | 2169A | [Alice and Bob](https://codeforces.com/contest/2169/problem/A) | 900 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/2169/A%20-%20Alice%20and%20Bob/solution.cpp) |
 | 2266A | [Good Contest](https://codeforces.com/contest/2266/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/2266/A%20-%20Good%20Contest/solution.cpp) |
 | 2267A | [Turn Into a Palindrome](https://codeforces.com/contest/2267/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/2267/A%20-%20Turn%20Into%20a%20Palindrome/solution.cpp) |
@@ -211,6 +213,7 @@
 | 1343B | [Balanced Array](https://codeforces.com/contest/1343/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1343/B%20-%20Balanced%20Array/solution.cpp) |
 | 1409A | [Yet Another Two Integers Problem](https://codeforces.com/contest/1409/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1409/A%20-%20Yet%20Another%20Two%20Integers%20Problem/solution.cpp) |
 | 1421A | [XORwice](https://codeforces.com/contest/1421/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1421/A%20-%20XORwice/solution.cpp) |
+| 1542A | [Odd Set](https://codeforces.com/contest/1542/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1542/A%20-%20Odd%20Set/solution.cpp) |
 | 1729A | [Two Elevators](https://codeforces.com/contest/1729/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1729/A%20-%20Two%20Elevators/solution.cpp) |
 | 1788A | [One and Two](https://codeforces.com/contest/1788/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1788/A%20-%20One%20and%20Two/solution.cpp) |
 | 1857A | [Array Coloring](https://codeforces.com/contest/1857/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1857/A%20-%20Array%20Coloring/solution.cpp) |
@@ -218,6 +221,7 @@
 | 1873B | [Good Kid](https://codeforces.com/contest/1873/problem/B) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1873/B%20-%20Good%20Kid/solution.cpp) |
 | 1873C | [Target Practice](https://codeforces.com/contest/1873/problem/C) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1873/C%20-%20Target%20Practice/solution.cpp) |
 | 1899A | [Game with Integers](https://codeforces.com/contest/1899/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1899/A%20-%20Game%20with%20Integers/solution.cpp) |
+| 1951A | [Dual Trigger](https://codeforces.com/contest/1951/problem/A) | 900 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1951/A%20-%20Dual%20Trigger/solution.cpp) |
 | 1999A | [A+B Again?](https://codeforces.com/contest/1999/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/1999/A%20-%20A%2BB%20Again%3F/solution.cpp) |
 | 2009A | [Minimize!](https://codeforces.com/contest/2009/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/2009/A%20-%20Minimize!/solution.cpp) |
 | 2044A | [Easy Problem](https://codeforces.com/contest/2044/problem/A) | 800 | [C++17 (GCC 7-32)](https://github.com/BooruguHasini/Codeforces_Problems/blob/HEAD/2044/A%20-%20Easy%20Problem/solution.cpp) |
